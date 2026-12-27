@@ -1,0 +1,28 @@
+/* Contract: doc block, go-to-definition link, parameter hint, rainbow bracket, fold and bookmark styles; override the --doc-* / --rainbow-* / --accent variables to recolour. */
+.cm-editor.cm-light-theme :is(.cm-doc-tag, .cm-doc-tag *) { color: var(--doc-tag, #0033b3); font-weight: bold; }
+.cm-editor.cm-light-theme :is(.cm-doc-type, .cm-doc-type *) { color: var(--doc-type, #00627a); }
+.cm-editor.cm-light-theme :is(.cm-doc-variable, .cm-doc-variable *) { color: var(--doc-variable, #871094); }
+.cm-editor.cm-dark-theme :is(.cm-doc-tag, .cm-doc-tag *) { color: var(--doc-tag, #77b767); font-weight: bold; }
+.cm-editor.cm-dark-theme :is(.cm-doc-type, .cm-doc-type *) { color: var(--doc-type, #b5b6e3); }
+.cm-editor.cm-dark-theme :is(.cm-doc-variable, .cm-doc-variable *) { color: var(--doc-variable, #c792ea); }
+.cm-editor :is(.cm-goto-link, .cm-goto-link *) { color: var(--accent, #3574f0); text-decoration: underline; cursor: pointer; }
+.cm-editor .cm-param-hint { padding: 3px 8px; max-width: min(640px, 90vw); font-family: monospace; font-size: 0.9em; white-space: pre-wrap; direction: ltr; }
+.cm-editor .cm-param-hint strong { color: var(--accent, #3574f0); }
+.cm-editor.cm-dark-theme :is(.cm-rainbow-0, .cm-rainbow-0 *) { color: var(--rainbow-1, #e8ba36); }
+.cm-editor.cm-dark-theme :is(.cm-rainbow-1, .cm-rainbow-1 *) { color: var(--rainbow-2, #54a857); }
+.cm-editor.cm-dark-theme :is(.cm-rainbow-2, .cm-rainbow-2 *) { color: var(--rainbow-3, #359ff4); }
+.cm-editor.cm-dark-theme :is(.cm-rainbow-3, .cm-rainbow-3 *) { color: var(--rainbow-4, #da70d6); }
+.cm-editor.cm-dark-theme :is(.cm-rainbow-4, .cm-rainbow-4 *) { color: var(--rainbow-5, #ff9454); }
+.cm-editor.cm-dark-theme :is(.cm-rainbow-5, .cm-rainbow-5 *) { color: var(--rainbow-6, #4fc1c9); }
+.cm-editor.cm-light-theme :is(.cm-rainbow-0, .cm-rainbow-0 *) { color: var(--rainbow-1, #8a6100); }
+.cm-editor.cm-light-theme :is(.cm-rainbow-1, .cm-rainbow-1 *) { color: var(--rainbow-2, #1d7a33); }
+.cm-editor.cm-light-theme :is(.cm-rainbow-2, .cm-rainbow-2 *) { color: var(--rainbow-3, #1750eb); }
+.cm-editor.cm-light-theme :is(.cm-rainbow-3, .cm-rainbow-3 *) { color: var(--rainbow-4, #a020a0); }
+.cm-editor.cm-light-theme :is(.cm-rainbow-4, .cm-rainbow-4 *) { color: var(--rainbow-5, #c2410c); }
+.cm-editor.cm-light-theme :is(.cm-rainbow-5, .cm-rainbow-5 *) { color: var(--rainbow-6, #00727d); }
+.cm-editor .cm-foldGutter span { display: inline-block; min-width: 1em; text-align: center; cursor: pointer; }
+@media (hover: hover) { .cm-editor .cm-gutters:not(:hover) .cm-fold-open { opacity: 0; } }
+.cm-editor .cm-foldPlaceholder { padding-inline: 4px; border: 1px solid var(--border, currentColor); border-radius: 4px; background: var(--editor-active-line, transparent); color: var(--muted, inherit); cursor: pointer; }
+.cm-editor .cm-bookmarks { min-width: 14px; cursor: pointer; }
+.cm-editor .cm-bookmark { display: inline-block; min-width: 12px; font: bold 10px/11px monospace; text-align: center; color: var(--accent-fg, #ffffff); background: var(--accent, #3574f0); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); vertical-align: middle; height: 14px; }
+.cm-editor .cm-gutterElement[style*="visibility: hidden"] .cm-bookmark { visibility: hidden; }
